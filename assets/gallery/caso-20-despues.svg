@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Caso 20 (despues): Condiciones del escritorio">
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f7f5"/>
+      <stop offset="100%" stop-color="#dfece8"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#142d54"/>
+      <stop offset="100%" stop-color="#245ed1"/>
+    </linearGradient>
+    <linearGradient id="glareGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4c4" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#f7b731" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0b1729" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- Fondo arquitectónico base -->
+  <rect width="800" height="500" fill="url(#wallGrad)"/>
+  <g stroke="#c4ddd4" stroke-opacity="0.45" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+  </g>
+  <!-- Piso -->
+  <rect x="0" y="388" width="800" height="112" fill="#cfd9e8"/>
+  <line x1="0" y1="388" x2="800" y2="388" stroke="#9cb0cb" stroke-width="2"/>
+
+  <!-- Escena específica del caso -->
+  
+  <!-- Escritorio vista frontal -->
+  <g filter="url(#softShadow)">
+    <rect x="150" y="236" width="500" height="18" rx="5" fill="#c99a6b" stroke="#9f7248" stroke-width="1.5"/>
+    <rect x="174" y="254" width="16" height="134" fill="#17273d"/>
+    <rect x="610" y="254" width="16" height="134" fill="#17273d"/>
+  </g>
+  <rect x="310" y="128" width="180" height="108" rx="8" fill="#0b1729"/>
+  <rect x="320" y="138" width="160" height="88" rx="4" fill="url(#screenGrad)"/>
+    <!-- Espacio inferior completamente libre con reposapiés y cajonera lateral externa -->
+    <rect x="206" y="264" width="388" height="118" rx="10" fill="#dcf7ec" stroke="#0f8a5f" stroke-width="2" stroke-dasharray="8 5"/>
+    <polygon points="344,386 456,386 446,358 354,358" fill="#17273d"/>
+    <text x="400" y="314" text-anchor="middle" fill="#0f8a5f" font-family="Inter, sans-serif" font-weight="800" font-size="15">ESPACIO LIBRE PARA PIERNAS</text>
+    <rect x="668" y="274" width="84" height="114" rx="8" fill="#17273d"/>
+    
+  <g transform="translate(616 206)">
+    <circle r="18" fill="#0f8a5f" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-7 0 L-2 5 L8 -6" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Barra superior discreta de identificación -->
+  <g transform="translate(24 22)">
+    <rect width="234" height="32" rx="16" fill="#dff6ed" stroke="#9adcc5" stroke-width="1.5"/>
+    <circle cx="18" cy="16" r="5" fill="#0f8a5f"/>
+    <text x="32" y="20.5" fill="#086a48" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="11.5" letter-spacing="0.5">DESPUÉS · CONTROL APLICADO</text>
+  </g>
+  <g transform="translate(696 22)">
+    <rect width="80" height="32" rx="16" fill="#0b1729" fill-opacity="0.88"/>
+    <text x="40" y="20.5" text-anchor="middle" fill="#eef4ff" font-family="ui-monospace, monospace" font-weight="700" font-size="12">CASO 20</text>
+  </g>
+</svg>

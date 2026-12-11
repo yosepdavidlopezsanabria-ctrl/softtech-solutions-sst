@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Caso 06 (despues): Iluminación inadecuada">
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f7f5"/>
+      <stop offset="100%" stop-color="#dfece8"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#142d54"/>
+      <stop offset="100%" stop-color="#245ed1"/>
+    </linearGradient>
+    <linearGradient id="glareGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4c4" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#f7b731" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0b1729" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- Fondo arquitectónico base -->
+  <rect width="800" height="500" fill="url(#wallGrad)"/>
+  <g stroke="#c4ddd4" stroke-opacity="0.45" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M100 0V500M200 0V500M300 0V500M400 0V500M500 0V500M600 0V500M700 0V500"/>
+  </g>
+  <!-- Piso -->
+  <rect x="0" y="388" width="800" height="112" fill="#cfd9e8"/>
+  <line x1="0" y1="388" x2="800" y2="388" stroke="#9cb0cb" stroke-width="2"/>
+
+  <!-- Escena específica del caso -->
+  
+  <!-- Escritorio vista frontal -->
+  <g filter="url(#softShadow)">
+    <rect x="150" y="294" width="500" height="18" rx="5" fill="#c99a6b" stroke="#9f7248" stroke-width="1.5"/>
+    <rect x="174" y="312" width="16" height="76" fill="#17273d"/>
+    <rect x="610" y="312" width="16" height="76" fill="#17273d"/>
+  </g>
+  <rect x="285" y="176" width="230" height="118" rx="8" fill="#0b1729"/>
+    <!-- Dos luminarias LED difusas balanceadas + pantalla legible -->
+    <rect x="170" y="48" width="160" height="14" rx="6" fill="#245ed1"/>
+    <rect x="470" y="48" width="160" height="14" rx="6" fill="#245ed1"/>
+    <polygon points="185,62 315,62 380,294 120,294" fill="#ffffff" fill-opacity="0.22"/>
+    <polygon points="485,62 615,62 680,294 420,294" fill="#ffffff" fill-opacity="0.22"/>
+    <rect x="297" y="186" width="206" height="98" rx="4" fill="url(#screenGrad)"/>
+    <rect x="316" y="206" width="110" height="10" rx="3" fill="#b7d3ff"/>
+    <rect x="316" y="226" width="160" height="8" rx="3" fill="#83aaff" fill-opacity="0.6"/>
+    <rect x="316" y="244" width="135" height="8" rx="3" fill="#83aaff" fill-opacity="0.5"/>
+    
+  <g transform="translate(536 176)">
+    <circle r="18" fill="#0f8a5f" stroke="#ffffff" stroke-width="3"/>
+    <path d="M-7 0 L-2 5 L8 -6" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Barra superior discreta de identificación -->
+  <g transform="translate(24 22)">
+    <rect width="234" height="32" rx="16" fill="#dff6ed" stroke="#9adcc5" stroke-width="1.5"/>
+    <circle cx="18" cy="16" r="5" fill="#0f8a5f"/>
+    <text x="32" y="20.5" fill="#086a48" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="11.5" letter-spacing="0.5">DESPUÉS · CONTROL APLICADO</text>
+  </g>
+  <g transform="translate(696 22)">
+    <rect width="80" height="32" rx="16" fill="#0b1729" fill-opacity="0.88"/>
+    <text x="40" y="20.5" text-anchor="middle" fill="#eef4ff" font-family="ui-monospace, monospace" font-weight="700" font-size="12">CASO 06</text>
+  </g>
+</svg>

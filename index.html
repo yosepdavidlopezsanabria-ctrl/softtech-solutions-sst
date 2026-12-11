@@ -1,0 +1,1137 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SoftTech Solutions | Workplace Safety &amp; SG-SST</title>
+    <meta
+      name="description"
+      content="Portal corporativo de Seguridad y Salud en el Trabajo (SG-SST) de SoftTech Solutions: estructura organizacional de 25 colaboradores, matriz de peligros, caso en video, planos arquitectónicos 3D en Blender y herramientas de bienestar."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Ir al contenido principal</a>
+
+    <div class="app-shell">
+      <!-- =================================================================
+           HEADER CORPORATIVO + NAVEGACIÓN PEGAJOSA
+           ================================================================= -->
+      <header class="site-header" id="site-header">
+        <div class="topbar">
+          <div class="container topbar-inner">
+            <a class="brand-btn" href="#inicio" aria-label="SoftTech Solutions, ir al panel general">
+              <span class="brand-mark">
+                <img
+                  src="assets/images/logo-softtech-mark.png"
+                  alt="Logo SoftTech Solutions"
+                  width="44"
+                  height="44"
+                />
+              </span>
+              <span>
+                <strong class="brand-title">SoftTech Solutions</strong>
+                <span class="brand-subtitle">WORKPLACE SAFETY</span>
+              </span>
+            </a>
+
+            <div class="topbar-actions">
+              <span class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                Espacio SST · 25 colaboradores
+              </span>
+
+              <button
+                type="button"
+                id="theme-toggle"
+                class="icon-btn-dark"
+                aria-pressed="false"
+                aria-label="Cambiar a modo oscuro"
+              ></button>
+
+              <button
+                type="button"
+                id="mobile-menu-btn"
+                class="icon-btn-dark mobile-menu-toggle"
+                aria-expanded="false"
+                aria-controls="menu-movil"
+                aria-label="Abrir menú"
+              >
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 6h18M3 12h18M3 18h18" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navegación Desktop -->
+        <nav class="container nav-desktop" aria-label="Secciones del portal SST">
+          <a class="nav-link" href="#inicio" data-nav-target="inicio" aria-current="location">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>
+            Panel general
+          </a>
+          <a class="nav-link" href="#cargos" data-nav-target="cargos">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            Cargos
+          </a>
+          <a class="nav-link" href="#video" data-nav-target="video">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M8 4v16l13-8L8 4Z"/></svg>
+            Video Caso 07
+          </a>
+          <a class="nav-link" href="#planos" data-nav-target="planos">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5ZM3 7l9 5 9-5m-9 5v10"/></svg>
+            Planos 3D
+          </a>
+          <a class="nav-link" href="#matriz" data-nav-target="matriz">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 4h18v16H3zM3 9h18M3 14h18M9 9v11"/></svg>
+            Matriz
+          </a>
+          <a class="nav-link" href="#galeria" data-nav-target="galeria">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 4h18v16H3zM3 17l5-5 4 4 3-3 6 6M16 8h.01"/></svg>
+            Galería
+          </a>
+          <a class="nav-link" href="#pausas" data-nav-target="pausas">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>
+            Pausas
+          </a>
+          <a class="nav-link" href="#fatiga" data-nav-target="fatiga">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg>
+            Fatiga visual
+          </a>
+          <a class="nav-link" href="#puesto" data-nav-target="puesto">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M3 4h18v12H3zM12 16v4m-4 0h8"/></svg>
+            Puesto ideal
+          </a>
+          <a class="nav-link" href="#glosario" data-nav-target="glosario">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 5v16M12 5C9 3 6 3 3 4v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-3-1-6-1-9 1Z"/></svg>
+            Glosario
+          </a>
+          <a class="nav-link" href="#normativa" data-nav-target="normativa">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 3v18M5 8h14M7 8l-3 7h6l-3-7ZM17 8l-3 7h6l-3-7ZM8 21h8"/></svg>
+            Normativa
+          </a>
+          <a class="nav-link" href="#qa" data-nav-target="qa">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 11v9H4V4h12M8 11l4 4 9-10"/></svg>
+            Lista QA
+          </a>
+        </nav>
+
+        <!-- Navegación Móvil -->
+        <nav class="nav-mobile" id="menu-movil" aria-label="Menú móvil de secciones" hidden>
+          <a class="nav-mobile-link" href="#inicio" data-nav-target="inicio">Panel general</a>
+          <a class="nav-mobile-link" href="#cargos" data-nav-target="cargos">Cargos de la empresa</a>
+          <a class="nav-mobile-link" href="#video" data-nav-target="video">Video Caso 07</a>
+          <a class="nav-mobile-link" href="#planos" data-nav-target="planos">Planos 3D (Blender)</a>
+          <a class="nav-mobile-link" href="#matriz" data-nav-target="matriz">Matriz de peligros</a>
+          <a class="nav-mobile-link" href="#galeria" data-nav-target="galeria">Galería antes / después (20)</a>
+          <a class="nav-mobile-link" href="#pausas" data-nav-target="pausas">Pausas activas</a>
+          <a class="nav-mobile-link" href="#fatiga" data-nav-target="fatiga">Fatiga visual</a>
+          <a class="nav-mobile-link" href="#puesto" data-nav-target="puesto">Puesto ideal</a>
+          <a class="nav-mobile-link" href="#glosario" data-nav-target="glosario">Glosario SST (30)</a>
+          <a class="nav-mobile-link" href="#normativa" data-nav-target="normativa">Marco normativo</a>
+          <a class="nav-mobile-link" href="#qa" data-nav-target="qa">Lista de chequeo QA</a>
+        </nav>
+
+        <!-- Banner de notificación del temporizador visual -->
+        <div class="timer-alert-banner" id="timer-alert-banner" role="status" hidden>
+          <div class="container timer-alert-inner">
+            <span><strong>Descanso visual:</strong> terminó el temporizador. Aparta la vista de la pantalla 20 segundos y cambia de postura.</span>
+            <button type="button" class="btn btn-secondary" id="timer-alert-close">Cerrar aviso</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- =================================================================
+           CONTENIDO PRINCIPAL
+           ================================================================= -->
+      <main id="contenido-principal" class="container main-content">
+        <!-- 1. PANEL GENERAL (#inicio) -->
+        <section id="inicio" class="page-section" aria-label="Panel general">
+          <div class="hero-banner">
+            <img
+              class="hero-bg-img"
+              src="assets/images/hero-office.jpg"
+              alt="Estación tecnológica ergonómica de SoftTech Solutions con doble monitor"
+              fetchpriority="high"
+            />
+            <div class="hero-scrim" aria-hidden="true"></div>
+            <div class="hero-inner">
+              <div class="hero-pill">
+                <img
+                  src="assets/images/logo-softtech-mark.png"
+                  alt=""
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                />
+                PANEL GENERAL DE SST · SOFTTECH SOLUTIONS
+              </div>
+
+              <h1 class="hero-title">
+                Seguridad que acompaña cada jornada<span class="hero-title-dot">.</span>
+              </h1>
+
+              <p class="hero-copy">
+                Conoce nuestra estructura organizacional, explora los planos arquitectónicos 3D en Blender, analiza el caso en video y aplica buenas prácticas preventivas en SoftTech Solutions.
+              </p>
+
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#planos">
+                  Explorar planos 3D
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
+                </a>
+                <a class="btn btn-hero-ghost" href="#cargos">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/></svg>
+                  Ver cargos (25)
+                </a>
+                <a class="btn btn-hero-ghost" href="#video">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 4v16l13-8L8 4Z"/></svg>
+                  Ver video Caso 07
+                </a>
+              </div>
+
+              <div class="hero-meta-strip">
+                <span>Actividad: <strong>Desarrollo de software y servicios TI</strong></span>
+                <span>Planta física: <strong>18 × 12 m (216 m²)</strong></span>
+                <span>Estándares SG-SST: <strong>Res. 0312 de 2019 (11–50 trabajadores)</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Indicadores KPI -->
+          <div class="kpi-grid" aria-label="Indicadores principales">
+            <a class="card card-interactive kpi-card" href="#cargos">
+              <span class="icon-chip kpi-icon tone-blue">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <span>
+                <span class="kpi-value">25</span>
+                <span class="kpi-label">Colaboradores en 4 áreas</span>
+              </span>
+              <span class="kpi-chevron" aria-hidden="true">›</span>
+            </a>
+
+            <a class="card card-interactive kpi-card" href="#planos">
+              <span class="icon-chip kpi-icon tone-green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5ZM3 7l9 5 9-5m-9 5v10"/></svg>
+              </span>
+              <span>
+                <span class="kpi-value">6 GLB</span>
+                <span class="kpi-label">Modelos 3D en Blender</span>
+              </span>
+              <span class="kpi-chevron" aria-hidden="true">›</span>
+            </a>
+
+            <a class="card card-interactive kpi-card" href="#matriz">
+              <span class="icon-chip kpi-icon tone-purple">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 2 21h20L12 3Zm0 6v4m0 4h.01"/></svg>
+              </span>
+              <span>
+                <span class="kpi-value">10</span>
+                <span class="kpi-label">Peligros IPER valorados</span>
+              </span>
+              <span class="kpi-chevron" aria-hidden="true">›</span>
+            </a>
+
+            <a class="card card-interactive kpi-card" href="#glosario">
+              <span class="icon-chip kpi-icon tone-amber">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v16M12 5C9 3 6 3 3 4v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-3-1-6-1-9 1Z"/></svg>
+              </span>
+              <span>
+                <span class="kpi-value">30</span>
+                <span class="kpi-label">Términos SST aplicados</span>
+              </span>
+              <span class="kpi-chevron" aria-hidden="true">›</span>
+            </a>
+          </div>
+
+          <!-- Gráficos interactivos (conectados a la matriz) -->
+          <div class="charts-grid">
+            <article class="card chart-card">
+              <h3>Distribución por nivel de riesgo</h3>
+              <p class="chart-sub">Haz clic en un nivel para filtrar la matriz de peligros</p>
+              <div class="donut-wrap">
+                <div class="donut-box">
+                  <svg id="donut-chart-svg" class="donut-svg" viewBox="0 0 128 128" aria-hidden="true"></svg>
+                  <span class="donut-center">
+                    <strong id="donut-total">10</strong>
+                    <span>Peligros</span>
+                  </span>
+                </div>
+                <div class="legend-list" id="donut-legend"></div>
+              </div>
+            </article>
+
+            <article class="card chart-card">
+              <h3>Peligros identificados por área</h3>
+              <p class="chart-sub">Registros preventivos según cada equipo de SoftTech Solutions</p>
+              <div class="area-bars" id="area-bars-list"></div>
+            </article>
+          </div>
+
+          <!-- Accesos rápidos -->
+          <div class="quick-section">
+            <h2 class="quick-heading">Accesos rápidos</h2>
+            <div class="quick-grid">
+              <a class="card card-interactive quick-card" href="#cargos">
+                <span class="icon-chip quick-card-icon tone-blue">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/></svg>
+                </span>
+                <span>Estructura y cargos</span>
+                <span class="quick-card-arrow">→</span>
+              </a>
+              <a class="card card-interactive quick-card" href="#video">
+                <span class="icon-chip quick-card-icon tone-green">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 4v16l13-8L8 4Z"/></svg>
+                </span>
+                <span>Video Caso 07 (UPS)</span>
+                <span class="quick-card-arrow">→</span>
+              </a>
+              <a class="card card-interactive quick-card" href="#planos">
+                <span class="icon-chip quick-card-icon tone-purple">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5ZM3 7l9 5 9-5m-9 5v10"/></svg>
+                </span>
+                <span>Planos 3D en Blender</span>
+                <span class="quick-card-arrow">→</span>
+              </a>
+              <a class="card card-interactive quick-card" href="#qa">
+                <span class="icon-chip quick-card-icon tone-amber">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11v9H4V4h12M8 11l4 4 9-10"/></svg>
+                </span>
+                <span>Lista de chequeo QA</span>
+                <span class="quick-card-arrow">→</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===============================================================
+             2. CARGOS DE LA EMPRESA (#cargos) — REQUISITO 2
+             =============================================================== -->
+        <section id="cargos" class="page-section" aria-labelledby="titulo-cargos">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            Organización y Talento Humano
+          </div>
+
+          <div class="section-head">
+            <div>
+              <h2 id="titulo-cargos" class="section-title">Cargos y estructura de SoftTech Solutions</h2>
+              <p class="section-desc">
+                Distribución realista de los <strong>25 colaboradores</strong> que integran la operación de desarrollo de software, soporte técnico, infraestructura y gestión administrativa, alineada con nuestra capacidad de planta (20 estaciones TI + 5 plazas colaborativas) y las obligaciones del SG-SST.
+              </p>
+            </div>
+          </div>
+
+          <!-- Resumen numérico consistente -->
+          <div class="org-summary-grid">
+            <div class="card org-stat-card">
+              <div class="org-stat-label">Planta de personal</div>
+              <div class="org-stat-value">25 trabajadores</div>
+              <div class="org-stat-sub">16 cargos en 4 áreas funcionales</div>
+            </div>
+            <div class="card org-stat-card">
+              <div class="org-stat-label">Modalidad laboral</div>
+              <div class="org-stat-value">15 · 7 · 3</div>
+              <div class="org-stat-sub">15 presenciales · 7 híbridos · 3 teletrabajo</div>
+            </div>
+            <div class="card org-stat-card">
+              <div class="org-stat-label">Comité COPASST</div>
+              <div class="org-stat-value">1 + 1 paritario</div>
+              <div class="org-stat-sub">Con suplentes (rango 10 a 49 · Res. 2013/86)</div>
+            </div>
+            <div class="card org-stat-card">
+              <div class="org-stat-label">Estándar SG-SST</div>
+              <div class="org-stat-value">Grupo 11–50</div>
+              <div class="org-stat-sub">Res. 0312 de 2019 · Art. 9 y 10 (Riesgo I–III)</div>
+            </div>
+          </div>
+
+          <!-- Controles de filtrado y vista -->
+          <div class="card org-toolbar">
+            <div class="org-filter-pills" id="org-area-pills" role="group" aria-label="Filtrar cargos por área"></div>
+
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.65rem">
+              <select id="org-level-select" class="control-input" aria-label="Filtrar por nivel jerárquico">
+                <option value="Todos">Todos los niveles</option>
+              </select>
+
+              <div class="segmented-group" role="group" aria-label="Cambiar vista organizacional">
+                <button type="button" class="segmented-btn" data-org-view="areas" aria-pressed="true">Por áreas</button>
+                <button type="button" class="segmented-btn" data-org-view="hierarchy" aria-pressed="false">Por nivel jerárquico</button>
+              </div>
+            </div>
+          </div>
+
+          <p id="org-filter-status" class="footnote" style="margin:0 0 0.85rem" aria-live="polite"></p>
+
+          <!-- Contenedor dinámico de cargos -->
+          <div id="org-content"></div>
+
+          <!-- Comités y cumplimiento organizacional -->
+          <div class="governance-grid" id="sst-committees-grid"></div>
+        </section>
+
+        <!-- ===============================================================
+             3. SECCIÓN DE VIDEO (#video) — REQUISITO 3
+             =============================================================== -->
+        <section id="video" class="page-section" aria-labelledby="titulo-video">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 4v16l13-8L8 4Z"/></svg>
+            </span>
+            Formación y Análisis de Casos
+          </div>
+
+          <div class="section-head">
+            <div>
+              <h2 id="titulo-video" class="section-title">Caso 07 en video: Un esfuerzo que terminó en lesión</h2>
+              <p class="section-desc">
+                Investigación audiovisual de un accidente laboral real simulado en el cuarto de comunicaciones de SoftTech Solutions, estructurada conforme a la Resolución 1401 de 2007 y la jerarquía de controles.
+              </p>
+            </div>
+          </div>
+
+          <article class="card video-layout">
+            <div class="video-stage">
+              <video
+                id="caso07-video"
+                class="video-player"
+                src="softtech-caso-07.mp4"
+                poster="assets/images/video-poster.svg"
+                controls
+                preload="metadata"
+                playsinline
+                aria-label="Video Caso 07: Un esfuerzo que terminó en lesión"
+              >
+                Tu navegador no soporta la reproducción de video HTML5. Puedes descargar el archivo MP4.
+              </video>
+
+              <div id="video-error-box" class="video-error-box" role="status" hidden>
+                No se pudo cargar el reproductor integrado. Utiliza el botón «Descargar MP4» para abrir el video localmente.
+              </div>
+
+              <div class="video-control-strip">
+                <span>
+                  Reproducción: <strong id="video-time-status" style="font-family:var(--font-mono);color:#ffffff">00:00 / 01:10</strong> · MP4 H.264 optimizado (faststart)
+                </span>
+                <div class="speed-pills" role="group" aria-label="Velocidad de reproducción">
+                  <span>Velocidad:</span>
+                  <button type="button" class="speed-btn" data-video-speed="0.75" aria-pressed="false">0.75×</button>
+                  <button type="button" class="speed-btn" data-video-speed="1" aria-pressed="true">1×</button>
+                  <button type="button" class="speed-btn" data-video-speed="1.25" aria-pressed="false">1.25×</button>
+                  <button type="button" class="speed-btn" data-video-speed="1.5" aria-pressed="false">1.5×</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="video-sidebar">
+              <div>
+                <p class="video-kicker">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 4v16l13-8L8 4Z"/></svg>
+                  VIDEO EDUCATIVO · 01:10 · RIESGO BIOMECÁNICO
+                </p>
+                <h3 class="video-title">Levantamiento manual de UPS (&gt; 28 kg)</h3>
+                <p class="video-summary">
+                  Selecciona cualquiera de los cinco capítulos para saltar directamente al segmento del análisis en el reproductor.
+                </p>
+
+                <div class="chapter-list" id="video-chapters" aria-label="Capítulos del video"></div>
+              </div>
+
+              <div class="video-actions">
+                <a class="btn btn-primary" href="softtech-caso-07.mp4" download>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></svg>
+                  Descargar MP4
+                </a>
+                <a class="btn btn-secondary" href="#planos">
+                  Ver control en plano 3D →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <details class="card transcript-box accordion-item">
+            <summary>
+              <span>Leer transcripción accesible del video (resumen completo sin audio)</span>
+              <span class="accordion-chevron">›</span>
+            </summary>
+            <div class="transcript-body">
+              <p><strong>01 · Qué ocurrió (Cuarto de comunicaciones):</strong> Un analista de soporte debía trasladar una UPS de más de 28 kg desde el suelo para una actividad de mantenimiento, sin ayuda ni equipo de apoyo. Flexionó la espalda, sintió dolor lumbar intenso inmediato y presentó una lumbalgia aguda que le impidió continuar.</p>
+              <p><strong>02 · Análisis de causas:</strong> Como causas inmediatas se identificaron la manipulación manual de carga pesada, la postura inadecuada y la ausencia de ayuda mecánica o de un compañero. Como causas básicas: falta de planificación de la tarea, capacitación insuficiente en manejo de cargas y ausencia de un procedimiento seguro (pregunta 5 Porqués).</p>
+              <p><strong>03 · Plan de intervención (Jerarquía de controles):</strong> (1) Utilizar carros y ayudas mecánicas —responsable Infraestructura—, (2) Definir un procedimiento seguro de traslado —SST y Soporte—, (3) Capacitar al personal en técnicas seguras y límites de carga —SST—, y (4) Verificar y hacer seguimiento periódico —Coordinación—.</p>
+              <p><strong>Cierre normativo:</strong> «Ningún equipo vale más que tu salud. Prevenir es una responsabilidad de todos» (Resolución 1401 de 2007 · Ley 1562 de 2012).</p>
+            </div>
+          </details>
+        </section>
+
+        <!-- ===============================================================
+             4. PLANOS COMO MODELOS 3D EN BLENDER (#planos) — REQUISITO 4
+             =============================================================== -->
+        <section id="planos" class="page-section" aria-labelledby="titulo-planos">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5ZM3 7l9 5 9-5m-9 5v10"/></svg>
+            </span>
+            Modelos 3D Interactivos · Blender 4.2 LTS (.GLB + .BLEND)
+          </div>
+
+          <div class="planos-header-bar">
+            <div>
+              <h2 id="titulo-planos" class="section-title">Planos 3D interactivos creados en Blender</h2>
+              <p class="section-desc">
+                Todos los planos fueron modelados en <strong>Blender 4.2 LTS</strong> y exportados como archivos <strong>3D reales (.GLB PBR)</strong>. Rota en 360°, haz zoom, activa capas de evacuación o malla técnica y descarga cada modelo o el proyecto editable <code>.blend</code>.
+              </p>
+            </div>
+
+            <a class="btn btn-primary" href="assets/models/softtech-oficina-sst.blend" download="softtech-oficina-sst.blend">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></svg>
+              Descargar proyecto (.BLEND)
+            </a>
+          </div>
+
+          <!-- VISOR INTERACTIVO DE MODELOS 3D BLENDER (.GLB) -->
+          <div class="card planos-stage-card viewer3d-shell">
+            <div class="viewer3d-canvas-wrap" id="blender-canvas-wrap">
+              <div class="viewer3d-labels-overlay" id="blender-labels-overlay" aria-hidden="true"></div>
+              <div class="viewer3d-loading" id="blender-loading-status" role="status">Cargando modelo 3D de Blender…</div>
+
+              <div class="render-top-hud">
+                <span id="blender-hud-pill" class="render-hud-pill">Blender 4.2 · 01-planta-general.glb</span>
+                <div style="display:flex;flex-wrap:wrap;gap:0.4rem">
+                  <button type="button" id="blender-alt-cam" class="render-hud-btn" aria-pressed="false">Vista isométrica</button>
+                  <button type="button" id="blender-reset-cam" class="render-hud-btn">Restablecer cámara</button>
+                  <button type="button" id="blender-fullscreen" class="render-hud-btn" aria-label="Pantalla completa del visor 3D">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg>
+                    Ampliar
+                  </button>
+                </div>
+              </div>
+
+              <div class="viewer3d-hint">
+                Arrastra para rotar 360° · Rueda para zoom · Clic derecho para desplazar
+              </div>
+            </div>
+
+            <div class="render-info-panel">
+              <div aria-live="polite" aria-atomic="true">
+                <div id="model-counter" class="render-counter">MODELO 3D BLENDER 01 / 06</div>
+                <h3 id="model-title" class="render-title">Planta arquitectónica 3D (vista cenital)</h3>
+                <p id="model-category" class="render-cat">Distribución integral · 18 × 12 m</p>
+
+                <div class="render-spec-grid">
+                  <div class="render-spec-item">
+                    <span>Origen y formato</span>
+                    <strong id="spec-format">Blender 4.2 · GLB PBR</strong>
+                  </div>
+                  <div class="render-spec-item">
+                    <span>Geometría real</span>
+                    <strong id="spec-geometry">Cargando malla…</strong>
+                  </div>
+                  <div class="render-spec-item">
+                    <span>Escala modelada</span>
+                    <strong id="spec-area">18 × 12 m (216 m²)</strong>
+                  </div>
+                  <div class="render-spec-item">
+                    <span>Referencia técnica</span>
+                    <strong id="spec-norm">NTC 1461 · Res. 0312</strong>
+                  </div>
+                </div>
+
+                <div class="render-improvement">
+                  <h4>Control SST modelado en 3D</h4>
+                  <p id="model-improvement"></p>
+                  <div id="model-highlights" class="render-highlights"></div>
+                </div>
+
+                <div class="toggle-list" style="margin-top:0.9rem">
+                  <label class="toggle-row">
+                    <span>Rutas de evacuación (NTC 1461)</span>
+                    <input type="checkbox" data-blender-layer="routes" checked />
+                  </label>
+                  <label class="toggle-row">
+                    <span>Muros de corte arquitectónico</span>
+                    <input type="checkbox" data-blender-layer="walls" checked />
+                  </label>
+                  <label class="toggle-row">
+                    <span>Etiquetas 3D sobre el modelo</span>
+                    <input type="checkbox" data-blender-layer="labels" checked />
+                  </label>
+                  <label class="toggle-row">
+                    <span>Inspección de malla (Wireframe)</span>
+                    <input type="checkbox" data-blender-layer="wireframe" />
+                  </label>
+                  <label class="toggle-row">
+                    <span>Rotación orbital automática</span>
+                    <input type="checkbox" data-blender-layer="rotate" />
+                  </label>
+                </div>
+              </div>
+
+              <div class="render-nav-footer">
+                <div style="display:flex;gap:0.45rem">
+                  <button type="button" id="model-prev-btn" class="btn btn-secondary" aria-label="Modelo 3D anterior">
+                    ← Anterior
+                  </button>
+                  <button type="button" id="model-next-btn" class="btn btn-secondary" aria-label="Modelo 3D siguiente">
+                    Siguiente →
+                  </button>
+                </div>
+                <a id="model-download-glb" class="btn btn-primary" href="assets/models/01-planta-general.glb" download>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></svg>
+                  Descargar .GLB
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Selector de los 6 Modelos 3D de Blender -->
+          <ol id="model-thumbs-list" class="render-thumbs-grid" aria-label="Seleccionar modelo 3D de Blender"></ol>
+
+          <!-- Ficha técnica normativa -->
+          <div class="card ficha-card">
+            <div class="ficha-copy">
+              <h3>Ficha técnica de los modelos Blender y señalización (NTC 1461)</h3>
+              <p>
+                Los 6 modelos 3D fueron creados con geometría paramétrica en <strong>Blender 4.2 LTS</strong> con materiales Principled BSDF y exportados a glTF binario (<code>.glb</code>). Representan la planta de <strong>18 × 12 m (216 m²)</strong> con 20 estaciones TI, 5 plazas colaborativas, cuarto de servidores con carro mecánico para UPS (&gt; 28 kg), extintor CO₂, botiquín, punto ecológico, gabinete RAEE y rutas hacia los puntos de encuentro A y B.
+              </p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:0.5rem">
+              <a class="btn btn-secondary" href="assets/models/softtech-oficina-sst.blend" download="softtech-oficina-sst.blend">
+                Archivo fuente .BLEND
+              </a>
+              <a class="btn btn-secondary" href="ACT%201%20SST%20(1).pdf" target="_blank" rel="noopener">
+                Diagnóstico (PDF)
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===============================================================
+             5. MATRIZ DE PELIGROS (#matriz)
+             =============================================================== -->
+        <section id="matriz" class="page-section" aria-labelledby="titulo-matriz">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h18v16H3zM3 9h18M3 14h18M9 9v11"/></svg>
+            </span>
+            Prevención e Identificación IPER
+          </div>
+
+          <div class="section-head">
+            <div>
+              <h2 id="titulo-matriz" class="section-title">Matriz de peligros</h2>
+              <p class="section-desc">
+                Consulta los peligros priorizados en el entorno tecnológico de SoftTech Solutions, fíltralos por área o nivel de riesgo y exporta el listado a CSV.
+              </p>
+            </div>
+          </div>
+
+          <div class="card filter-panel">
+            <div class="filter-grid-4">
+              <label class="control-input search-box">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--ui-muted)"><path d="M16 10a6 6 0 1 1-12 0 6 6 0 0 1 12 0Zm-2 5 6 6"/></svg>
+                <input type="search" id="matrix-search" placeholder="Buscar peligro, actividad o control" aria-label="Buscar peligro, actividad o control" />
+              </label>
+
+              <select id="matrix-level" class="control-input" aria-label="Filtrar por nivel">
+                <option value="">Todos los niveles</option>
+              </select>
+
+              <select id="matrix-area" class="control-input" aria-label="Filtrar por área">
+                <option value="">Todas las áreas</option>
+              </select>
+
+              <select id="matrix-class" class="control-input" aria-label="Filtrar por clasificación">
+                <option value="">Todas las clasificaciones</option>
+              </select>
+            </div>
+
+            <div class="filter-footer">
+              <p id="matrix-count" aria-live="polite" style="margin:0;font-size:0.875rem;color:var(--ui-muted)">10 de 10 peligros</p>
+              <div style="display:flex;flex-wrap:wrap;gap:0.5rem">
+                <button type="button" id="matrix-clear" class="btn btn-secondary">Limpiar filtros</button>
+                <button type="button" id="matrix-export" class="btn btn-primary">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></svg>
+                  Exportar CSV
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card table-card" role="region" tabindex="0" aria-label="Tabla de matriz de peligros">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Peligro</th>
+                  <th>Actividad</th>
+                  <th>Área</th>
+                  <th>Clasificación</th>
+                  <th>Nivel</th>
+                  <th>Control recomendado</th>
+                </tr>
+              </thead>
+              <tbody id="matrix-tbody"></tbody>
+            </table>
+            <p id="matrix-empty" class="table-empty" hidden>No se encontraron peligros con los filtros seleccionados.</p>
+          </div>
+
+          <p class="footnote">
+            Niveles orientativos para fines preventivos y académicos. La valoración certificada requiere aplicar la metodología GTC 45 por personal con licencia vigente en SST.
+          </p>
+        </section>
+
+        <!-- ===============================================================
+             5B. GALERÍA INTERACTIVA ANTES / DESPUÉS (#galeria) — 20 PELIGROS
+             =============================================================== -->
+        <section id="galeria" class="page-section" aria-labelledby="titulo-galeria">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h18v16H3zM3 17l5-5 4 4 3-3 6 6M16 8h.01"/></svg>
+            </span>
+            Prevención Visual · 20 Casos Comparativos
+          </div>
+
+          <div class="section-head">
+            <div>
+              <h2 id="titulo-galeria" class="section-title">Galería interactiva de peligros: antes y después</h2>
+              <p class="section-desc">
+                Explora los <strong>20 peligros laborales</strong> frecuentes en entornos de desarrollo de software. Desliza o alterna entre la condición insegura (<strong>Antes</strong>) y el control preventivo aplicado (<strong>Después</strong>) para ver qué cambia y por qué protege la salud del equipo.
+              </p>
+            </div>
+          </div>
+
+          <!-- Filtros de la galería (mismo estilo que Matriz de peligros) -->
+          <div class="card filter-panel">
+            <div class="gallery-filter-grid">
+              <label class="control-input search-box">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--ui-muted)"><path d="M16 10a6 6 0 1 1-12 0 6 6 0 0 1 12 0Zm-2 5 6 6"/></svg>
+                <input type="search" id="gallery-search" placeholder="Buscar por peligro, área o medida preventiva" aria-label="Buscar peligro en la galería" />
+              </label>
+
+              <select id="gallery-area" class="control-input" aria-label="Filtrar galería por área">
+                <option value="">Todas las áreas</option>
+              </select>
+
+              <select id="gallery-level" class="control-input" aria-label="Filtrar galería por nivel de riesgo">
+                <option value="">Todos los niveles</option>
+              </select>
+            </div>
+
+            <div class="filter-footer">
+              <p id="gallery-count" aria-live="polite" style="margin:0;font-size:0.875rem;color:var(--ui-muted)">Mostrando 6 de 20 casos encontrados</p>
+              <button type="button" id="gallery-clear" class="btn btn-secondary">Limpiar filtros</button>
+            </div>
+          </div>
+
+          <!-- Visor comparativo principal con deslizador interactivo -->
+          <article class="card gallery-stage" id="gallery-stage" aria-label="Comparador interactivo antes y después">
+            <div class="gallery-stage-media">
+              <div class="ba-comparator" id="ba-stage-comparator" style="--pos:50%">
+                <img id="ba-stage-after" class="ba-layer" src="assets/gallery/caso-01-despues.svg" alt="" />
+                <img id="ba-stage-before" class="ba-layer ba-layer--before" src="assets/gallery/caso-01-antes.svg" alt="" />
+                <div class="ba-divider" aria-hidden="true"></div>
+                <div class="ba-handle" aria-hidden="true">◂▸</div>
+                <input
+                  type="range"
+                  id="ba-stage-range"
+                  class="ba-range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  aria-label="Deslizar para comparar la situación antes y después"
+                />
+              </div>
+
+              <div class="gallery-stage-bar">
+                <div class="segmented-group" role="group" aria-label="Modo de comparación visual">
+                  <button type="button" class="segmented-btn" data-ba-mode="antes" aria-pressed="false">Antes</button>
+                  <button type="button" class="segmented-btn" data-ba-mode="comparar" aria-pressed="true">Deslizador</button>
+                  <button type="button" class="segmented-btn" data-ba-mode="despues" aria-pressed="false">Después</button>
+                </div>
+
+                <button type="button" id="gallery-open-modal" class="btn btn-secondary">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg>
+                  Ampliar comparador
+                </button>
+              </div>
+            </div>
+
+            <div class="gallery-stage-info">
+              <div aria-live="polite" aria-atomic="true">
+                <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.5rem">
+                  <span id="stage-case-code" class="render-counter">CASO 01 / 20</span>
+                  <span id="stage-case-badge"></span>
+                </div>
+                <h3 id="stage-case-title" class="render-title">Postura prolongada</h3>
+                <p id="stage-case-meta" class="render-cat">Desarrollo · Biomecánico</p>
+
+                <div class="gallery-compare-boxes">
+                  <div class="compare-box compare-box--before">
+                    <span class="compare-box-label">● Antes · Condición insegura</span>
+                    <p id="stage-before-desc"></p>
+                  </div>
+                  <div class="compare-box compare-box--after">
+                    <span class="compare-box-label">● Después · Control preventivo</span>
+                    <p id="stage-after-desc"></p>
+                  </div>
+                </div>
+
+                <p class="gallery-relevance" id="stage-relevance"></p>
+              </div>
+
+              <div class="render-nav-footer">
+                <div style="display:flex;gap:0.45rem">
+                  <button type="button" id="stage-prev-btn" class="btn btn-secondary" aria-label="Peligro anterior">← Anterior</button>
+                  <button type="button" id="stage-next-btn" class="btn btn-secondary" aria-label="Peligro siguiente">Siguiente →</button>
+                </div>
+                <span style="font-size:0.78rem;color:var(--ui-muted)">Arrastra el deslizador sobre la ilustración</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cuadrícula de los 20 casos -->
+          <div class="gallery-grid" id="gallery-grid"></div>
+          <p id="gallery-empty" class="card table-empty" style="margin-top:1rem" hidden>No hay casos que coincidan con los filtros seleccionados.</p>
+          <button type="button" id="gallery-toggle-all" class="btn btn-secondary" style="margin-top:1rem" aria-expanded="false">Ver los 20 casos</button>
+        </section>
+
+        <!-- ===============================================================
+             6. PAUSAS ACTIVAS (#pausas)
+             =============================================================== -->
+        <section id="pausas" class="page-section" aria-labelledby="titulo-pausas">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>
+            </span>
+            Bienestar Laboral
+          </div>
+
+          <div class="section-head">
+            <div>
+              <h2 id="titulo-pausas" class="section-title">Pausas activas</h2>
+              <p class="section-desc">
+                Elige una rutina breve para liberar tensión muscular, alternar la postura y prevenir trastornos osteomusculares durante las jornadas de programación y soporte.
+              </p>
+            </div>
+          </div>
+
+          <div class="pauses-selector-grid" id="pauses-tabs"></div>
+          <article class="card pause-detail-card" id="pause-detail-card"></article>
+        </section>
+
+        <!-- ===============================================================
+             7. FATIGA VISUAL (#fatiga)
+             =============================================================== -->
+        <section id="fatiga" class="page-section" aria-labelledby="titulo-fatiga">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2"/></svg>
+            </span>
+            Salud Visual
+          </div>
+
+          <div class="section-head">
+            <div>
+              <h2 id="titulo-fatiga" class="section-title">Fatiga visual</h2>
+              <p class="section-desc">
+                Programa descansos regulares para prevenir el síndrome visual informático y reducir la fatiga ocular frente a múltiples monitores.
+              </p>
+            </div>
+          </div>
+
+          <div class="fatigue-grid">
+            <article class="card timer-card">
+              <h3 style="margin:0;font-size:1.1rem;font-weight:700">Temporizador de descanso</h3>
+              <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.5rem;margin-top:1rem">
+                <button type="button" class="btn btn-secondary" data-timer-min="20" aria-pressed="true">20 min</button>
+                <button type="button" class="btn btn-secondary" data-timer-min="30" aria-pressed="false">30 min</button>
+                <button type="button" class="btn btn-secondary" data-timer-min="45" aria-pressed="false">45 min</button>
+              </div>
+              <p id="timer-readout" class="timer-readout" role="timer" aria-label="Tiempo restante">20:00</p>
+              <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.55rem">
+                <button type="button" id="timer-toggle" class="btn btn-primary">Iniciar</button>
+                <button type="button" id="timer-reset" class="btn btn-secondary">Reiniciar</button>
+              </div>
+            </article>
+
+            <article class="card rule-card">
+              <span class="icon-chip tone-blue" style="width:46px;height:46px">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Zm13 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+              </span>
+              <h3 style="margin:1rem 0 0;font-size:1.25rem;font-weight:700">Regla 20-20-20</h3>
+              <p style="margin:0.55rem 0 0;font-size:0.9rem;line-height:1.65;color:var(--ui-muted)">
+                Cada <strong>20 minutos</strong> frente al monitor, aparta la vista y enfoca durante <strong>20 segundos</strong> un objeto ubicado a unos <strong>6 metros (20 pies)</strong>. Aprovecha para parpadear de forma consciente y relajar cuello y hombros.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===============================================================
+             8. PUESTO DE TRABAJO IDEAL (#puesto)
+             =============================================================== -->
+        <section id="puesto" class="page-section" aria-labelledby="titulo-puesto">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h18v12H3zM12 16v4m-4 0h8"/></svg>
+            </span>
+            Ergonomía en Oficina y Teletrabajo
+          </div>
+
+          <div class="section-head">
+            <div>
+              <h2 id="titulo-puesto" class="section-title">Puesto de trabajo ideal</h2>
+              <p class="section-desc">
+                Guía práctica para adecuar tanto las 20 estaciones presenciales de SoftTech Solutions como los puestos de trabajo en casa de los colaboradores híbridos y remotos.
+              </p>
+            </div>
+          </div>
+
+          <div class="workstation-grid">
+            <figure class="card workstation-figure">
+              <img
+                src="assets/images/workstation-ideal.jpg"
+                alt="Puesto de trabajo ergonómico con silla lumbar, doble monitor a altura ocular, reposapiés y bandeja pasacables"
+                loading="lazy"
+              />
+              <figcaption>
+                Referencia ergonómica de estación TI: apoyo lumbar regulable, doble monitor en brazo articulado, reposapiés y gestión de cables oculta.
+              </figcaption>
+            </figure>
+
+            <div class="accordion-stack" id="workstation-accordion"></div>
+          </div>
+        </section>
+
+        <!-- ===============================================================
+             9. GLOSARIO SST (#glosario)
+             =============================================================== -->
+        <section id="glosario" class="page-section" aria-labelledby="titulo-glosario">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v16M12 5C9 3 6 3 3 4v15c3-1 6-1 9 2 3-3 6-3 9-2V4c-3-1-6-1-9 1Z"/></svg>
+            </span>
+            Conocimiento SST · Actividad 2
+          </div>
+
+          <div class="section-head">
+            <div>
+              <h2 id="titulo-glosario" class="section-title">Glosario SST aplicado al software</h2>
+              <p class="section-desc">
+                Los 30 términos clave de Seguridad y Salud en el Trabajo con ejemplos concretos de la operación diaria en SoftTech Solutions.
+              </p>
+            </div>
+          </div>
+
+          <label class="control-input search-box" style="max-width:480px">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--ui-muted)"><path d="M16 10a6 6 0 1 1-12 0 6 6 0 0 1 12 0Zm-2 5 6 6"/></svg>
+            <input type="search" id="glossary-search" placeholder="Buscar término, definición o ejemplo" aria-label="Buscar término en el glosario" />
+          </label>
+
+          <p id="glossary-count" class="footnote" style="margin:0.85rem 0" aria-live="polite"></p>
+          <div class="glossary-grid" id="glossary-grid"></div>
+          <button type="button" id="glossary-toggle-btn" class="btn btn-secondary" style="margin-top:1rem" aria-expanded="false"></button>
+        </section>
+
+        <!-- ===============================================================
+             10. MARCO NORMATIVO Y DOCUMENTACIÓN (#normativa)
+             =============================================================== -->
+        <section id="normativa" class="page-section" aria-labelledby="titulo-normativa">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M5 8h14M7 8l-3 7h6l-3-7ZM17 8l-3 7h6l-3-7ZM8 21h8"/></svg>
+            </span>
+            Legislación Vigente · Actividad 3
+          </div>
+
+          <div class="section-head">
+            <div>
+              <h2 id="titulo-normativa" class="section-title">Marco normativo y documentos del proyecto</h2>
+              <p class="section-desc">
+                Resumen normativo aplicable a SoftTech Solutions en Colombia (Seguridad Social Integral, Riesgos Laborales, COPASST, Convivencia y Estándares Mínimos) y acceso directo a los documentos fuente del repositorio.
+              </p>
+            </div>
+          </div>
+
+          <div class="legal-grid" id="legal-grid"></div>
+          <div class="acronyms-strip" id="acronyms-strip" aria-label="Siglas del Sistema de Seguridad Social"></div>
+
+          <h3 style="margin:1.5rem 0 0.75rem;font-size:1.05rem;font-weight:700">Documentos oficiales de respaldo (carpeta raíz)</h3>
+          <div class="docs-bar" id="project-docs-bar"></div>
+        </section>
+
+        <!-- ===============================================================
+             11. LISTA DE CHEQUEO QA (#qa)
+             =============================================================== -->
+        <section id="qa" class="page-section" aria-labelledby="titulo-qa">
+          <div class="section-eyebrow">
+            <span class="section-eyebrow-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11v9H4V4h12M8 11l4 4 9-10"/></svg>
+            </span>
+            Evaluación del Puesto
+          </div>
+
+          <div class="section-head">
+            <div>
+              <h2 id="titulo-qa" class="section-title">Lista de chequeo QA</h2>
+              <p class="section-desc">
+                Autoevaluación orientativa del puesto de trabajo (oficina o teletrabajo). El progreso se guarda automáticamente en esta sesión y puede exportarse a CSV.
+              </p>
+            </div>
+          </div>
+
+          <div class="card qa-summary-card">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem">
+              <div>
+                <h3 style="margin:0;font-size:1rem;font-weight:700">Cumplimiento general</h3>
+                <p style="margin:0.2rem 0 0;font-size:0.875rem;color:var(--ui-muted)">Calculado sobre los criterios aplicables ya evaluados.</p>
+              </div>
+              <p id="qa-pct" aria-live="polite" style="margin:0;font-size:1.95rem;font-weight:700;color:var(--ui-accent)">—</p>
+            </div>
+
+            <div class="qa-progress-track" aria-hidden="true">
+              <div id="qa-bar" class="qa-progress-fill" style="width:0%"></div>
+            </div>
+
+            <div class="qa-counters" id="qa-counters"></div>
+
+            <div class="qa-meta-form">
+              <label class="qa-field">
+                Responsable
+                <input id="qa-name" class="control-input" placeholder="Nombre del colaborador o evaluador" />
+              </label>
+              <label class="qa-field">
+                Fecha
+                <input id="qa-date" type="date" class="control-input" />
+              </label>
+              <label class="qa-field qa-field--full">
+                Observaciones
+                <textarea id="qa-notes" rows="2" class="control-input" style="padding-block:0.55rem" placeholder="Hallazgos o ajustes recomendados para el puesto..."></textarea>
+              </label>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:0.55rem;margin-top:1rem">
+              <button type="button" id="qa-export-btn" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></svg>
+                Exportar CSV
+              </button>
+              <button type="button" id="qa-reset-btn" class="btn btn-secondary">Reiniciar lista</button>
+            </div>
+          </div>
+
+          <div id="qa-groups"></div>
+          <section class="card" id="qa-actions-box" style="margin-top:1rem;padding:1.25rem"></section>
+        </section>
+      </main>
+
+      <!-- =================================================================
+           FOOTER CORPORATIVO
+           ================================================================= -->
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <div class="footer-brand">
+            <span class="brand-mark">
+              <img
+                src="assets/images/logo-softtech-mark.png"
+                alt="Logo SoftTech Solutions"
+                width="44"
+                height="44"
+              />
+            </span>
+            <div>
+              <strong style="display:block">SoftTech Solutions</strong>
+              <span style="color:var(--ui-muted)">Seguridad y salud en el trabajo · 25 colaboradores</span>
+            </div>
+          </div>
+
+          <div class="footer-right">
+            <div>Elaborado por <strong>Zurisadai Holguin Morales</strong> · SENA</div>
+            <div>Prevención, ergonomía, cultura de seguridad y protección ambiental</div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Modal comparador ampliado de la galería antes / después -->
+    <dialog id="gallery-lightbox" class="ui-dialog" aria-labelledby="glb-title">
+      <div class="dialog-head">
+        <div>
+          <span id="glb-code" class="render-counter">CASO 01 / 20</span>
+          <h3 id="glb-title" class="dialog-title">Postura prolongada</h3>
+        </div>
+        <button type="button" id="glb-close" class="btn btn-secondary" aria-label="Cerrar comparador ampliado">✕ Cerrar</button>
+      </div>
+
+      <div class="ba-comparator" id="ba-modal-comparator" style="--pos:50%;border-radius:0.75rem;border:1px solid var(--ui-line)">
+        <img id="ba-modal-after" class="ba-layer" src="" alt="" />
+        <img id="ba-modal-before" class="ba-layer ba-layer--before" src="" alt="" />
+        <div class="ba-divider" aria-hidden="true"></div>
+        <div class="ba-handle" aria-hidden="true">◂▸</div>
+        <input
+          type="range"
+          id="ba-modal-range"
+          class="ba-range"
+          min="0"
+          max="100"
+          value="50"
+          aria-label="Deslizador comparativo ampliado antes y después"
+        />
+      </div>
+
+      <div class="gallery-compare-boxes" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <div class="compare-box compare-box--before">
+          <span class="compare-box-label">● Antes · Condición insegura</span>
+          <p id="glb-before-desc"></p>
+        </div>
+        <div class="compare-box compare-box--after">
+          <span class="compare-box-label">● Después · Control preventivo</span>
+          <p id="glb-after-desc"></p>
+        </div>
+      </div>
+
+      <p class="gallery-relevance" id="glb-relevance"></p>
+
+      <div class="lightbox-footer">
+        <div class="segmented-group" role="group" aria-label="Alternar vista en modal">
+          <button type="button" class="segmented-btn" data-modal-ba-mode="antes" aria-pressed="false">Antes</button>
+          <button type="button" class="segmented-btn" data-modal-ba-mode="comparar" aria-pressed="true">Deslizador</button>
+          <button type="button" class="segmented-btn" data-modal-ba-mode="despues" aria-pressed="false">Después</button>
+        </div>
+        <div style="display:flex;gap:0.5rem">
+          <button type="button" id="glb-prev" class="btn btn-secondary">← Anterior</button>
+          <button type="button" id="glb-next" class="btn btn-secondary">Siguiente →</button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Modal confirmación reinicio QA -->
+    <dialog id="qa-reset-dialog" class="ui-dialog" style="width:min(92vw,520px)" aria-labelledby="qa-reset-title">
+      <div class="dialog-head">
+        <h3 id="qa-reset-title" class="dialog-title">Reiniciar lista de chequeo</h3>
+      </div>
+      <p style="margin:0 0 1.25rem;font-size:0.9rem;color:var(--ui-muted)">
+        Se borrarán los datos, las respuestas marcadas y las acciones correctivas registradas en esta sesión.
+      </p>
+      <div style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0.55rem">
+        <button type="button" id="qa-reset-cancel" class="btn btn-secondary">Cancelar</button>
+        <button type="button" id="qa-reset-confirm" class="btn btn-primary">Sí, reiniciar</button>
+      </div>
+    </dialog>
+
+    <!-- Scripts locales (compatibles con servidor HTTP y apertura directa file://) -->
+    <script src="js/vendor/three-bundle.js" defer></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/viewer3d.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
